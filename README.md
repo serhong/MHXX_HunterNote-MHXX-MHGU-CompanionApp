@@ -7,7 +7,7 @@
 각 기능들이 자연스럽게 연결되도록 노력했습니다. ex) '세팅' -> '데미지 계산기', '세팅' -> '도감', '세팅' -> '호석 티이머'  
 안드로이드 폰과 Windows PC에서 같은 화면으로 돌아갑니다. 
 - 한국어 · English · 日本語
-- 무료, 광고 없음
+
 
 ## 주요 기능
 
@@ -41,7 +41,7 @@
   (https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)<br>
   (https://www.facebook.com/AthenasArmorSetSearch/)
   
-- **お守りタイマー (호석 타이머)**: 호석 타이머 기능은 이 도구를 바탕으로 만들었고, 원작자 くるみパン님과 v4.1.1을 만든 こめこ님 두 분의 허락을 받았습니다.
+- **お守りタイマー (호석 타이머)**: 호석 타이머 기능은 이 도구를 바탕으로 만들었고, 원작자 くるみパン님과 v4.1.1을 만든 こめこ님 두 분의 허락을 받았습니다.<br>
   くるみパン ([X @chigiripan_13](https://x.com/chigiripan_13), [배포 영상](https://youtu.be/G8XyUMnuRXY))<br>
           こめこ ([X @Komek_9798yrke](https://x.com/Komek_9798yrke), [배포 링크](https://drive.google.com/file/d/1bLV6mi5Fp-myy8iqhChcPLaWJ3QFeGI1/view?usp=drive_link))
 
