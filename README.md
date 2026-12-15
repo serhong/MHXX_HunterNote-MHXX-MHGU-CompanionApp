@@ -42,11 +42,11 @@
   (https://www.facebook.com/AthenasArmorSetSearch/)
   
 - **お守りタイマー (호석 타이머)**: 호석 타이머 기능은 이 도구를 바탕으로 만들었고, 원작자 くるみパン님과 v4.1.1을 만든 こめこ님 두 분의 허락을 받았습니다.
-  - 원작: くるみパン ([X @chigiripan_13](https://x.com/chigiripan_13), [배포 영상](https://youtu.be/G8XyUMnuRXY))
+  - 원작: くるみパン ([X @chigiripan_13](https://x.com/chigiripan_13), [배포 영상](https://youtu.be/G8XyUMnuRXY))<br>
           こめこ ([X @Komek_9798yrke](https://x.com/Komek_9798yrke), [배포 링크](https://drive.google.com/file/d/1bLV6mi5Fp-myy8iqhChcPLaWJ3QFeGI1/view?usp=drive_link))
 
 **앱 아이콘 그림**: 10송님께서 그려주셨습니다! 너무 이쁜 그림 다시 한번 감사합니다!<br>
-10송:https://youtube.com/@10songee?si=bUalhjJDiTYemJPG
+10송: https://youtube.com/@10songee?si=bUalhjJDiTYemJPG
 
 「몬스터 헌터」와 게임 안 이름·그림의 권리는 CAPCOM에 있습니다. 이 앱은 팬이 만든 비공식 앱이며 CAPCOM과 관계가 없습니다.
 
