@@ -1,7 +1,7 @@
-<!-- 이 파일은 본 저장소 tools/release/public_README.md 에서 온다. 여기서 고치지 말 것 -->
+<!-- 이 파일은 본 저장소 tools/release/public_README_KR.md 에서 온다(README_KR.md와 같은 글, 저장소 첫 화면용). 여기서 고치지 말 것 -->
 # MHXX HunterNote
 
-**한국어** · [English](README.en.md) · [日本語](README.ja.md)
+**한국어** · [English](README_EN.md) · [日本語](README_JP.md)
 
 **몬스터 헌터 더블 크로스(MHXX / MHGU)** 를 할 때 도움을 주고자 만든 앱입니다.<br>
 한국 번역이 없는 MHXX(MHGU)를 더 많은 국내 헌터들이 편하게 즐길 수 있도록 만들기 시작했습니다.<br>

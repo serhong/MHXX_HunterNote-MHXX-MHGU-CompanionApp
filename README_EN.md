@@ -1,7 +1,7 @@
-<!-- This file comes from tools/release/public_README.en.md in the main repository. Do not edit it here. -->
+<!-- This file comes from tools/release/public_README_EN.md in the main repository. Do not edit it here. -->
 # MHXX HunterNote
 
-[한국어](README.md) · **English** · [日本語](README.ja.md)
+[한국어](README_KR.md) · **English** · [日本語](README_JP.md)
 
 A companion app for **Monster Hunter Generations Ultimate (MHGU / MHXX)**.<br>
 I started it so that more hunters in Korea, where the game never got an official Korean translation, could enjoy MHXX (MHGU) comfortably.<br>
