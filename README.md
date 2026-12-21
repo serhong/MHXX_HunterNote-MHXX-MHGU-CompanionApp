@@ -29,7 +29,7 @@ Database, set search, damage calculator and charm timer for Monster Hunter Gener
 
 <h3 align="center">
 <a href="../../issues/new/choose">버그 신고 · 기능 제안</a> &nbsp;|&nbsp;
-<a href="../../discussions">질문 · 자유 의견</a> &nbsp;|&nbsp;
+<a href="../../discussions">질문 · 자유 의견 · 후기</a> &nbsp;|&nbsp;
 <a href="https://discord.gg/WXpdN7w5Qn">디스코드</a>
 </h3>
 
