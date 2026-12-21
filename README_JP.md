@@ -1,7 +1,7 @@
-<!-- This file comes from tools/release/public_README.ja.md in the main repository. Do not edit it here. -->
+<!-- This file comes from tools/release/public_README_JP.md in the main repository. Do not edit it here. -->
 # MHXX HunterNote
 
-[한국어](README.md) · [English](README.en.md) · **日本語**
+[한국어](README_KR.md) · [English](README_EN.md) · **日本語**
 
 **モンスターハンターダブルクロス(MHXX / MHGU)** を遊ぶときに役立つように作ったアプリです。<br>
 韓国語版が出ていない MHXX(MHGU) を、もっと多くの韓国のハンターが気軽に楽しめるようにと作り始めました。<br>
