@@ -1,12 +1,12 @@
 <!-- This file comes from tools/release/public_README.en.md in the main repository. Do not edit it here. -->
 # MHXX HunterNote
 
-**[한국어](README.md)** · **English**
+[한국어](README.md) · **English** · [日本語](README.ja.md)
 
 A companion app for **Monster Hunter Generations Ultimate (MHGU / MHXX)**.<br>
 I started it so that more hunters in Korea, where the game never got an official Korean translation, could enjoy MHXX (MHGU) comfortably.<br>
 The goal is to bring the database, set (armor combination) search, damage calculator and charm timer together in one app, so each one complements the others.<br>
-The features are linked to each other, e.g. 'Set' → 'Damage calculator', 'Set' → 'Database', 'Set' → 'Charm timer'.<br>
+The features are linked to each other, e.g. 'Sets' → 'Damage calculator', 'Sets' → 'Database', 'Sets' → 'Charm timer'.<br>
 It runs with the same screens on Android phones and Windows PCs.<br>
 Built with Claude.
 - Korean · English · Japanese
@@ -16,8 +16,8 @@ Built with Claude.
 | Menu | What you can do |
 |---|---|
 | **Database** | 20+ pages: monsters (hitzones, status resistances, part flinches, per-quest multipliers), items (where to get them, combinations, detailed values), upgrade trees for all 14 weapon types, armor, skills and decorations, quests, village requests, maps and gathering, motion values, Prowler, hunter arts and styles. Pages link to each other, so you can jump from a material → item → monster or quest |
-| **Set** | Find armor, decoration and charm combinations for the skills you want, save results (My Sets), simulator, total material list, share a result card as an image |
-| **Charm** | Register your charms (helps you pick only values the game can actually roll), and the charm timer that finds the frame for the charm you want |
+| **Sets** | Find armor, decoration and charm combinations for the skills you want, save results (My Sets), simulator, total material list, share a result card as an image |
+| **Charms** | Register your charms (helps you pick only values the game can actually roll), and the charm timer that finds the frame for the charm you want |
 | **Calc** | Damage calculator: monster, part and quest, weapon, style, motion and hunter arts, skills and buffs, and compare sets side by side |
 
 ## Download
