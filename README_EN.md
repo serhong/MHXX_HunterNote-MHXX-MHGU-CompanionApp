@@ -34,6 +34,8 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 - Feature requests and bug reports are welcome on our Discord channel.<br>
   **Discord: https://discord.gg/WXpdN7w5Qn**
 
+- You can also leave feedback here on GitHub: bug reports and feature requests in [Issues](../../issues/new/choose), questions and anything else in [Discussions](../../discussions).
+
 ## Thanks · Credits
 
 This app was possible thanks to the tools and resources below. Many thanks to their creators.

@@ -1,0 +1,31 @@
+name: "버그 신고 · Bug report · 不具合の報告"
+description: "앱이 이상하게 동작하거나 값이 틀렸을 때 / Something is broken or a value is wrong / 動作がおかしい・数値が違うとき"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "무슨 일이 있었나요? · What happened? · 何が起きましたか?"
+      description: "어느 화면에서 무엇을 했고, 어떻게 됐는지 적어 주세요. 스크린샷이 있으면 끌어다 놓아 주세요. / Which screen, what you did, what happened. Drag in screenshots if you have them. / どの画面で何をしてどうなったか。スクリーンショットがあれば貼ってください。"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "원래 어떻게 돼야 하나요? · What did you expect? · 本来どうなるべきですか?"
+      description: "게임 속 값이 다르면 맞는 값도 적어 주세요. / If an in-game value differs, please write the correct one. / ゲーム内の値と違う場合は正しい値も書いてください。"
+  - type: dropdown
+    id: device
+    attributes:
+      label: "기기 · Device · 端末"
+      options:
+        - "Android"
+        - "Windows PC"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "앱 버전 · App version · アプリのバージョン"
+      description: "설정(톱니) 메뉴에서 볼 수 있어요. / Shown in the settings (gear) menu. / 設定(歯車)メニューで確認できます。"
+      placeholder: "1.4.2"

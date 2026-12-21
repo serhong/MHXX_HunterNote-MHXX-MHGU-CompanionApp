@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "질문 · 자유 의견 · Questions & ideas · 質問・自由な意見"
+    url: https://github.com/serhong/mhxx_hunternote-releases/discussions
+    about: "가볍게 묻거나 이야기하고 싶을 땐 Discussions로 / For questions and casual talk, use Discussions / 気軽な質問や雑談は Discussions へ"
+  - name: "디스코드 · Discord"
+    url: https://discord.gg/WXpdN7w5Qn
+    about: "디스코드 채널에서도 의견을 받아요 / We also take feedback on Discord / Discord でも意見を受け付けています"

@@ -34,6 +34,8 @@ Claude を使って作りました。
 - 要望・不具合の報告は Discord チャンネルで受け付けています。<br>
   **Discord: https://discord.gg/WXpdN7w5Qn**
 
+- GitHub でも意見を受け付けています。不具合の報告や機能の提案は [Issues](../../issues/new/choose)、質問や自由な意見は [Discussions](../../discussions) へどうぞ。
+
 ## 謝辞・出典
 
 このアプリは以下のツールや資料のおかげで作ることができました。作者の皆さまに感謝いたします。

@@ -22,3 +22,16 @@ Database, set search, damage calculator and charm timer for Monster Hunter Gener
 <h3 align="center"><a href="../../releases/latest">내려받기 · Download · ダウンロード</a></h3>
 
 <p align="center">Android (.apk) · Windows PC (.exe)</p>
+
+<br>
+
+<h2 align="center">의견 남기기 · Feedback · ご意見</h2>
+
+<h3 align="center">
+<a href="../../issues/new/choose">버그 신고 · 기능 제안</a> &nbsp;|&nbsp;
+<a href="../../discussions">질문 · 자유 의견</a> &nbsp;|&nbsp;
+<a href="https://discord.gg/WXpdN7w5Qn">디스코드</a>
+</h3>
+
+<p align="center">Bug reports & feature requests · Questions & ideas · Discord<br>
+不具合の報告・機能の提案 · 質問・自由な意見 · Discord</p>

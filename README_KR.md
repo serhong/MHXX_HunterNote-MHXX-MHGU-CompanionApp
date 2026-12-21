@@ -39,6 +39,8 @@ Claude를 통해 만들었습니다
 - 요구사항 또는 버그제보는 디스코드 채널에서 받고있습니다.<br>
   **디코채널: https://discord.gg/WXpdN7w5Qn**
 
+- GitHub에서도 의견을 받습니다. 버그 신고와 기능 제안은 [Issues](../../issues/new/choose), 질문이나 자유로운 이야기는 [Discussions](../../discussions)에 남겨 주세요.
+
 
 ## 감사의 말 · 출처
 

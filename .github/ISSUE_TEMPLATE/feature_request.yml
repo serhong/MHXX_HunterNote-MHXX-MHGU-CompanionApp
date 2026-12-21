@@ -1,0 +1,14 @@
+name: "기능 제안 · Feature request · 機能の提案"
+description: "있었으면 하는 기능이나 바꾸고 싶은 점 / A feature you want or something to improve / 欲しい機能や改善してほしい点"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "어떤 기능이 있으면 좋을까요? · What would you like? · どんな機能が欲しいですか?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "언제, 왜 필요한가요? · When and why would you use it? · いつ、なぜ必要ですか?"
