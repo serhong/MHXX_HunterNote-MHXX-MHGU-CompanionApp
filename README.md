@@ -33,5 +33,14 @@ Database, set search, damage calculator and charm timer for Monster Hunter Gener
 <a href="https://discord.gg/WXpdN7w5Qn">디스코드</a>
 </h3>
 
-<p align="center">Bug reports & feature requests · Questions & ideas · Discord<br>
-不具合の報告・機能の提案 · 質問・自由な意見 · Discord</p>
+<h4 align="center">
+<a href="../../issues/new/choose">Bug reports & feature requests</a> &nbsp;|&nbsp;
+<a href="../../discussions">Questions & ideas & reviews</a> &nbsp;|&nbsp;
+<a href="https://discord.gg/WXpdN7w5Qn">Discord</a>
+</h4>
+
+<h5 align="center">
+<a href="../../issues/new/choose">不具合の報告・機能の提案</a> &nbsp;|&nbsp;
+<a href="../../discussions">質問・自由な意見・レビュー</a> &nbsp;|&nbsp;
+<a href="https://discord.gg/WXpdN7w5Qn">Discord</a>
+</h5>
